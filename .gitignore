@@ -1,0 +1,4 @@
+# No secrets in this repo
+.DS_Store
+*.zip
+.env
